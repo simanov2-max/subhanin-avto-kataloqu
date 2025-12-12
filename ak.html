@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVTO KATALOQ</title>
+
+<link rel="stylesheet" href="ak.css">
+</head>
+<body>
+    <h1>
+        <span class="span1">
+        Avto Kataloq
+        </span>
+    </h1>
+    
+    
+    <input type="text" list="markalar" id="marka" placeholder="Marka ">
+<datalist class="det" id="markalar">
+    <option value="BMW">
+    <option value="Mercedes">
+    <option value="Audi">
+    <option value="Porsche">
+</datalist>
+
+
+    <input type="text" list="modeller" id="model" placeholder="Model">
+<datalist id="modeller"></datalist>
+<button id="axtar" >axtar</button>
+
+<div class="divv" id="result"></div>
+<div class="allcars" id="allcars"> </div>
+<div class="carsContainer" id="result1"></div>
+
+
+<script src="ak.js"></script>
+
+
+<div>
+    <button class="button1" id="geri" style="display: none;">Geri</button>
+    <script src="ak2.js"></script>
+</div>
+</body>
+</html>
